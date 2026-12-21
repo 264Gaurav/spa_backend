@@ -3,7 +3,7 @@ const mongoose = require('mongoose');
 
 const connectDB = () => {
 
-    const url = "mongodb+srv://gauravsingh264209:k3XZZVsnSoZwWFpJ@cluster0.rqa17k9.mongodb.net/smartParking";
+    const url = process.env.MONGODB_URL;
 
     mongoose.connect(url, {
         useNewUrlParser: true,
